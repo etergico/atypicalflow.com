@@ -350,29 +350,28 @@ strong {
 }
 
 /* 2. Contenedor de ancho completo */
-.schedule-section .atypical1 {
-  width: 100%;
+.atypical1 {
+  width: 100vw;
   max-width: 100vw;
-  /* Mantiene un alto similar al actual y se adapta en pantallas pequeñas */
-  height: clamp(260px, 45vh, 460px);
+  margin-left: calc(50% - 50vw);
+  height: clamp(280px, 48vh, 500px);
   overflow: hidden;
   position: relative;
 }
 
 /* 3. El video llena todo el ancho y el alto sin deformarse */
-.schedule-section .atypical1 video {
-  width: 100%;
+.atypical1 video {
+ width: 100%;
   height: 100%;
   display: block;
   object-fit: cover;
-  /* Ajusta el enfoque vertical/horizontal si se recorta (ej: 50% 35%) */
   object-position: center center;
 }
 
 /* 4. Ajuste fino para celulares */
 @media (max-width: 768px) {
-  .schedule-section .atypical1 {
-    height: clamp(220px, 34vh, 300px);
+  .atypical1 {
+    height: clamp(220px, 35vh, 320px);
   }
 }
 

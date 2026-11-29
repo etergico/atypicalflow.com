@@ -349,8 +349,8 @@ strong {
   width: 30% !important;
 }
 .schedule-section .atypical1 {
-  width: 100%;
-  height: 40%;
+  width: 100% !important;
+  height: 100% !important;
   object-fit: cover;
 }
 

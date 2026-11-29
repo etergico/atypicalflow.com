@@ -350,13 +350,6 @@ strong {
 }
 
 
-/* 4. Ajuste fino para celulares */
-@media (max-width: 768px) {
-  .atypical1 {
-    height: clamp(220px, 35vh, 320px) !important;
-  }
-}
-
 
 /*---------------------------------------
   SITE HEADER              
@@ -703,7 +696,7 @@ strong {
 /*---------------------------------------
   SCHEDULE              
 -----------------------------------------*/
-.schedule-section img {
+.schedule-section video {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -712,14 +705,14 @@ strong {
   margin-bottom: -1em;
 }
 @media all and (max-width: 768px) {
-  .schedule-section img {
+  .schedule-section video {
     margin-top: -3em;
     margin-bottom: 0em;
   }
 
 }
 @media all and (max-width: 425px) {
-  .schedule-section img {
+  .schedule-section video {
     margin-top: -4em;
     margin-bottom: -2em;
   }

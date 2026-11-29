@@ -345,8 +345,8 @@ strong {
   height: 100%;
 }
 
-.atypical2 {
-  width: 60%;
+.site-footer .atypical2 {
+  width: 30% !important;
 }
 
 
